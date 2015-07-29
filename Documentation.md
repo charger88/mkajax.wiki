@@ -1,0 +1,1 @@
+You can read "How to" on project's website: http://dev.mikhail.kelner.ru/ajax/
